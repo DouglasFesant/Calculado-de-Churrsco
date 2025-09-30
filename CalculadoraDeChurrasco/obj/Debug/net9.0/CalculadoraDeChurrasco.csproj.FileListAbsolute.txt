@@ -1,0 +1,14 @@
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\bin\Debug\net9.0\CalculadoraDeChurrasco.exe
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\bin\Debug\net9.0\CalculadoraDeChurrasco.deps.json
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\bin\Debug\net9.0\CalculadoraDeChurrasco.runtimeconfig.json
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\bin\Debug\net9.0\CalculadoraDeChurrasco.dll
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\bin\Debug\net9.0\CalculadoraDeChurrasco.pdb
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.AssemblyInfoInputs.cache
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.AssemblyInfo.cs
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.csproj.CoreCompileInputs.cache
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.dll
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\refint\CalculadoraDeChurrasco.dll
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.pdb
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\CalculadoraDeChurrasco.genruntimeconfig.cache
+C:\Users\Douglas\source\repos\Churrasco\CalculadoraDeChurrasco\obj\Debug\net9.0\ref\CalculadoraDeChurrasco.dll
